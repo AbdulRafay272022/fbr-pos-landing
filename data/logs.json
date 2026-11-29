@@ -1,27 +1,27 @@
 {
   "entries": [
     {
-      "id": "mwzsg2hy-hvxb3",
-      "ts": "2026-11-28T02:25:40.006Z",
+      "id": "mx17vxe2-tka4n",
+      "ts": "2026-11-29T02:25:40.298Z",
       "site": "Phelix ERP",
       "event": "agent_start",
       "level": "info",
       "success": true,
       "details": {
-        "runId": "run-mwzsg2hv",
+        "runId": "run-mx17vxe0",
         "site": "Phelix ERP",
         "baseUrl": "https://phelixerp.online"
       }
     },
     {
-      "id": "mwzsg306-4v4h0",
-      "ts": "2026-11-28T02:25:40.662Z",
+      "id": "mx17vxv8-vlzjx",
+      "ts": "2026-11-29T02:25:40.916Z",
       "site": "Phelix ERP",
       "event": "agent_decision",
       "level": "info",
       "success": true,
       "details": {
-        "runId": "run-mwzsg2hv",
+        "runId": "run-mx17vxe0",
         "shouldScrape": false,
         "shouldGenerate": false,
         "shouldUpdate": false,
@@ -48,42 +48,42 @@
       }
     },
     {
-      "id": "mwzsg7wq-syqjb",
-      "ts": "2026-11-28T02:25:47.018Z",
+      "id": "mx17w2ai-bdmvu",
+      "ts": "2026-11-29T02:25:46.650Z",
       "site": "Phelix ERP",
       "event": "seo_fetch_complete",
       "level": "info",
       "success": true,
-      "durationMs": 4141,
+      "durationMs": 3520,
       "details": {
-        "runId": "run-mwzsg2hv",
+        "runId": "run-mx17vxe0",
         "pages": 1,
         "totalImpressions": 15
       }
     },
     {
-      "id": "mwzsg896-7k3wp",
-      "ts": "2026-11-28T02:25:47.466Z",
+      "id": "mx17w2k4-ib2h0",
+      "ts": "2026-11-29T02:25:46.996Z",
       "site": "Phelix ERP",
       "event": "conversion_optimized",
       "level": "info",
       "success": true,
-      "durationMs": 448,
+      "durationMs": 345,
       "details": {
-        "runId": "run-mwzsg2hv",
+        "runId": "run-mx17vxe0",
         "optimizedCount": 0
       }
     },
     {
-      "id": "mwzsg9xr-u0qgk",
-      "ts": "2026-11-28T02:25:49.647Z",
+      "id": "mx17w4bg-p7z5a",
+      "ts": "2026-11-29T02:25:49.276Z",
       "site": "Phelix ERP",
       "event": "decay_detected",
       "level": "info",
       "success": true,
-      "durationMs": 2181,
+      "durationMs": 2279,
       "details": {
-        "runId": "run-mwzsg2hv",
+        "runId": "run-mx17vxe0",
         "decaysFound": 0
       }
     }
