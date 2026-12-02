@@ -7,7 +7,7 @@
       "clicks": 0,
       "ctr": 0,
       "position": 6.642857142857143,
-      "fetchedAt": "2026-12-01T02:25:44.968Z"
+      "fetchedAt": "2026-12-02T02:25:44.982Z"
     }
   ],
   "queries": [
@@ -17,10 +17,10 @@
       "clicks": 0,
       "ctr": 0,
       "position": 14,
-      "fetchedAt": "2026-12-01T02:25:44.906Z"
+      "fetchedAt": "2026-12-02T02:25:44.982Z"
     }
   ],
-  "lastFetchedAt": "2026-12-01T02:25:44.968Z",
+  "lastFetchedAt": "2026-12-02T02:25:44.982Z",
   "summary": {
     "totalImpressions": 14,
     "totalClicks": 0,
