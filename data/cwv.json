@@ -3,25 +3,6 @@
     "https://phelixerp.online": [
       {
         "url": "https://phelixerp.online",
-        "fetchedAt": "2026-05-25T04:31:19.785Z",
-        "strategy": "mobile",
-        "performance": null,
-        "accessibility": null,
-        "bestPractices": null,
-        "seo": null,
-        "lcp": null,
-        "inp": null,
-        "cls": null,
-        "fcp": null,
-        "ttfb": null,
-        "cwvPasses": null,
-        "opportunities": [],
-        "errors": [
-          "PSI HTTP 429"
-        ]
-      },
-      {
-        "url": "https://phelixerp.online",
         "fetchedAt": "2026-06-01T04:18:32.250Z",
         "strategy": "mobile",
         "performance": null,
@@ -555,6 +536,25 @@
       {
         "url": "https://phelixerp.online",
         "fetchedAt": "2026-11-30T04:37:40.274Z",
+        "strategy": "mobile",
+        "performance": null,
+        "accessibility": null,
+        "bestPractices": null,
+        "seo": null,
+        "lcp": null,
+        "inp": null,
+        "cls": null,
+        "fcp": null,
+        "ttfb": null,
+        "cwvPasses": null,
+        "opportunities": [],
+        "errors": [
+          "PSI HTTP 429"
+        ]
+      },
+      {
+        "url": "https://phelixerp.online",
+        "fetchedAt": "2026-12-07T04:37:40.207Z",
         "strategy": "mobile",
         "performance": null,
         "accessibility": null,
@@ -4011,6 +4011,25 @@
         "errors": [
           "PSI HTTP 429"
         ]
+      },
+      {
+        "url": "https://phelixerp.online/blog/what-is-fbr-and-its-functions",
+        "fetchedAt": "2026-12-07T04:37:49.208Z",
+        "strategy": "mobile",
+        "performance": null,
+        "accessibility": null,
+        "bestPractices": null,
+        "seo": null,
+        "lcp": null,
+        "inp": null,
+        "cls": null,
+        "fcp": null,
+        "ttfb": null,
+        "cwvPasses": null,
+        "opportunities": [],
+        "errors": [
+          "PSI HTTP 429"
+        ]
       }
     ],
     "https://phelixerp.online/blog/best-fbr-pos-system-for-restaurant-in-rawalpindi": [
@@ -4283,6 +4302,25 @@
       {
         "url": "https://phelixerp.online/blog/best-fbr-pos-system-for-restaurant-in-rawalpindi",
         "fetchedAt": "2026-11-30T04:37:50.390Z",
+        "strategy": "mobile",
+        "performance": null,
+        "accessibility": null,
+        "bestPractices": null,
+        "seo": null,
+        "lcp": null,
+        "inp": null,
+        "cls": null,
+        "fcp": null,
+        "ttfb": null,
+        "cwvPasses": null,
+        "opportunities": [],
+        "errors": [
+          "PSI HTTP 429"
+        ]
+      },
+      {
+        "url": "https://phelixerp.online/blog/best-fbr-pos-system-for-restaurant-in-rawalpindi",
+        "fetchedAt": "2026-12-07T04:37:50.332Z",
         "strategy": "mobile",
         "performance": null,
         "accessibility": null,
@@ -4648,6 +4686,25 @@
         "errors": [
           "PSI HTTP 429"
         ]
+      },
+      {
+        "url": "https://phelixerp.online/blog/fbr-suspend-iris-pos-other-tax-services-maintenance",
+        "fetchedAt": "2026-12-07T04:37:42.462Z",
+        "strategy": "mobile",
+        "performance": null,
+        "accessibility": null,
+        "bestPractices": null,
+        "seo": null,
+        "lcp": null,
+        "inp": null,
+        "cls": null,
+        "fcp": null,
+        "ttfb": null,
+        "cwvPasses": null,
+        "opportunities": [],
+        "errors": [
+          "PSI HTTP 429"
+        ]
       }
     ],
     "https://phelixerp.online/blog/fbr-income-tax-return-deadline": [
@@ -4901,6 +4958,25 @@
       {
         "url": "https://phelixerp.online/blog/fbr-income-tax-return-deadline",
         "fetchedAt": "2026-11-30T04:37:43.647Z",
+        "strategy": "mobile",
+        "performance": null,
+        "accessibility": null,
+        "bestPractices": null,
+        "seo": null,
+        "lcp": null,
+        "inp": null,
+        "cls": null,
+        "fcp": null,
+        "ttfb": null,
+        "cwvPasses": null,
+        "opportunities": [],
+        "errors": [
+          "PSI HTTP 429"
+        ]
+      },
+      {
+        "url": "https://phelixerp.online/blog/fbr-income-tax-return-deadline",
+        "fetchedAt": "2026-12-07T04:37:43.589Z",
         "strategy": "mobile",
         "performance": null,
         "accessibility": null,
@@ -5184,6 +5260,25 @@
         "errors": [
           "PSI HTTP 429"
         ]
+      },
+      {
+        "url": "https://phelixerp.online/blog/fbr-tax-penalty",
+        "fetchedAt": "2026-12-07T04:37:44.712Z",
+        "strategy": "mobile",
+        "performance": null,
+        "accessibility": null,
+        "bestPractices": null,
+        "seo": null,
+        "lcp": null,
+        "inp": null,
+        "cls": null,
+        "fcp": null,
+        "ttfb": null,
+        "cwvPasses": null,
+        "opportunities": [],
+        "errors": [
+          "PSI HTTP 429"
+        ]
       }
     ],
     "https://phelixerp.online/blog/fbr-pos-sync-failed-how-to-fix-pakistan": [
@@ -5437,6 +5532,25 @@
       {
         "url": "https://phelixerp.online/blog/fbr-pos-sync-failed-how-to-fix-pakistan",
         "fetchedAt": "2026-11-30T04:37:45.894Z",
+        "strategy": "mobile",
+        "performance": null,
+        "accessibility": null,
+        "bestPractices": null,
+        "seo": null,
+        "lcp": null,
+        "inp": null,
+        "cls": null,
+        "fcp": null,
+        "ttfb": null,
+        "cwvPasses": null,
+        "opportunities": [],
+        "errors": [
+          "PSI HTTP 429"
+        ]
+      },
+      {
+        "url": "https://phelixerp.online/blog/fbr-pos-sync-failed-how-to-fix-pakistan",
+        "fetchedAt": "2026-12-07T04:37:45.835Z",
         "strategy": "mobile",
         "performance": null,
         "accessibility": null,
@@ -5720,6 +5834,25 @@
         "errors": [
           "PSI HTTP 429"
         ]
+      },
+      {
+        "url": "https://phelixerp.online/blog/best-fbr-pos-system-for-restaurant-in-faisalabad",
+        "fetchedAt": "2026-12-07T04:37:46.954Z",
+        "strategy": "mobile",
+        "performance": null,
+        "accessibility": null,
+        "bestPractices": null,
+        "seo": null,
+        "lcp": null,
+        "inp": null,
+        "cls": null,
+        "fcp": null,
+        "ttfb": null,
+        "cwvPasses": null,
+        "opportunities": [],
+        "errors": [
+          "PSI HTTP 429"
+        ]
       }
     ],
     "https://phelixerp.online/blog/fbr-penalty-increase-july-1": [
@@ -5988,6 +6121,25 @@
         "errors": [
           "PSI HTTP 429"
         ]
+      },
+      {
+        "url": "https://phelixerp.online/blog/fbr-penalty-increase-july-1",
+        "fetchedAt": "2026-12-07T04:37:48.080Z",
+        "strategy": "mobile",
+        "performance": null,
+        "accessibility": null,
+        "bestPractices": null,
+        "seo": null,
+        "lcp": null,
+        "inp": null,
+        "cls": null,
+        "fcp": null,
+        "ttfb": null,
+        "cwvPasses": null,
+        "opportunities": [],
+        "errors": [
+          "PSI HTTP 429"
+        ]
       }
     ],
     "https://phelixerp.online/blog/best-fbr-pos-system-for-restaurant-in-multan": [
@@ -6237,8 +6389,27 @@
         "errors": [
           "PSI HTTP 429"
         ]
+      },
+      {
+        "url": "https://phelixerp.online/blog/best-fbr-pos-system-for-restaurant-in-multan",
+        "fetchedAt": "2026-12-07T04:37:41.336Z",
+        "strategy": "mobile",
+        "performance": null,
+        "accessibility": null,
+        "bestPractices": null,
+        "seo": null,
+        "lcp": null,
+        "inp": null,
+        "cls": null,
+        "fcp": null,
+        "ttfb": null,
+        "cwvPasses": null,
+        "opportunities": [],
+        "errors": [
+          "PSI HTTP 429"
+        ]
       }
     ]
   },
-  "lastFullAuditAt": "2026-11-30T04:37:50.390Z"
+  "lastFullAuditAt": "2026-12-07T04:37:50.332Z"
 }
