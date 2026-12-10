@@ -191,6 +191,14 @@
       "slug": "best-fbr-pos-system-for-retail-in-karachi",
       "value": 1,
       "source": "direct"
+    },
+    {
+      "id": "eng-mxhgynm5-hpfl",
+      "ts": "2026-12-10T11:24:02.957Z",
+      "type": "scroll_depth",
+      "slug": "pos-system-karachi-fbr-compliant-solutions-for-karachi-businesses",
+      "value": 100,
+      "source": "direct"
     }
   ],
   "summary": {
@@ -222,6 +230,12 @@
       "avgScrollDepth": 0,
       "avgTimeOnPage": 0,
       "bounceRate": 1,
+      "totalSessions": 1
+    },
+    "pos-system-karachi-fbr-compliant-solutions-for-karachi-businesses": {
+      "avgScrollDepth": 100,
+      "avgTimeOnPage": 0,
+      "bounceRate": 0,
       "totalSessions": 1
     }
   },
