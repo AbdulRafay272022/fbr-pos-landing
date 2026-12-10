@@ -199,6 +199,14 @@
       "slug": "pos-system-karachi-fbr-compliant-solutions-for-karachi-businesses",
       "value": 100,
       "source": "direct"
+    },
+    {
+      "id": "eng-mxhhdk7a-zazc",
+      "ts": "2026-12-10T11:35:38.374Z",
+      "type": "scroll_depth",
+      "slug": "fbr-compliance-checklist-for-pakistani-businesses-2026-complete-guide",
+      "value": 100,
+      "source": "direct"
     }
   ],
   "summary": {
@@ -209,10 +217,10 @@
       "totalSessions": 3
     },
     "fbr-compliance-checklist-for-pakistani-businesses-2026-complete-guide": {
-      "avgScrollDepth": 79,
+      "avgScrollDepth": 89.5,
       "avgTimeOnPage": 0,
       "bounceRate": 0,
-      "totalSessions": 1
+      "totalSessions": 2
     },
     "fbr-compliance-checklist-pakistan-businesses-2026": {
       "avgScrollDepth": 79.3,
