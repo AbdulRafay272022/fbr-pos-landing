@@ -3,42 +3,42 @@
     {
       "slug": "multi-branch-pos-system-pakistan-managing-multiple-stores-with-fbr",
       "url": "https://phelixerp.online/blog/multi-branch-pos-system-pakistan-managing-multiple-stores-with-fbr",
-      "impressions": 1,
+      "impressions": 2,
       "clicks": 0,
       "ctr": 0,
-      "position": 10,
-      "fetchedAt": "2026-12-15T02:25:44.207Z"
+      "position": 7.5,
+      "fetchedAt": "2026-12-16T02:25:44.300Z"
     },
     {
       "slug": "retail-inventory-management-pakistan-track-stock-with-fbr-pos-system",
       "url": "https://phelixerp.online/blog/retail-inventory-management-pakistan-track-stock-with-fbr-pos-system",
-      "impressions": 12,
+      "impressions": 14,
       "clicks": 0,
       "ctr": 0,
-      "position": 15.916666666666666,
-      "fetchedAt": "2026-12-15T02:25:44.207Z"
+      "position": 13.785714285714286,
+      "fetchedAt": "2026-12-16T02:25:44.300Z"
     }
   ],
   "queries": [],
-  "lastFetchedAt": "2026-12-15T02:25:44.207Z",
+  "lastFetchedAt": "2026-12-16T02:25:44.300Z",
   "summary": {
-    "totalImpressions": 13,
+    "totalImpressions": 16,
     "totalClicks": 0,
     "avgCTR": 0,
-    "avgPosition": 12.958333333333332
+    "avgPosition": 10.642857142857142
   },
   "topPages": [
     {
       "slug": "retail-inventory-management-pakistan-track-stock-with-fbr-pos-system",
-      "impressions": 12,
+      "impressions": 14,
       "ctr": 0,
-      "position": 15.916666666666666
+      "position": 13.785714285714286
     },
     {
       "slug": "multi-branch-pos-system-pakistan-managing-multiple-stores-with-fbr",
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 10
+      "position": 7.5
     }
   ],
   "topQueries": []
