@@ -215,6 +215,14 @@
       "slug": "fbr-pos-system-pakistan-complete-guide-2026",
       "value": 100,
       "source": "direct"
+    },
+    {
+      "id": "eng-mxq3vay6-ot38",
+      "ts": "2026-12-16T12:27:27.150Z",
+      "type": "scroll_depth",
+      "slug": "retail-pos-compliance-pakistan-fbr-penalties-guide",
+      "value": 100,
+      "source": "direct"
     }
   ],
   "summary": {
@@ -255,6 +263,12 @@
       "totalSessions": 1
     },
     "fbr-pos-system-pakistan-complete-guide-2026": {
+      "avgScrollDepth": 100,
+      "avgTimeOnPage": 0,
+      "bounceRate": 0,
+      "totalSessions": 1
+    },
+    "retail-pos-compliance-pakistan-fbr-penalties-guide": {
       "avgScrollDepth": 100,
       "avgTimeOnPage": 0,
       "bounceRate": 0,
