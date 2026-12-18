@@ -225,11 +225,11 @@
       "source": "direct"
     },
     {
-      "id": "eng-mxtf8hf0-mx25",
-      "ts": "2026-12-18T20:08:56.364Z",
-      "type": "bounce",
+      "id": "eng-mxtf8hv9-njk0",
+      "ts": "2026-12-18T20:08:56.949Z",
+      "type": "scroll_depth",
       "slug": "billing-software-clothing-store-lahore",
-      "value": 1,
+      "value": 0,
       "source": "direct"
     }
   ],
@@ -285,7 +285,7 @@
     "billing-software-clothing-store-lahore": {
       "avgScrollDepth": 0,
       "avgTimeOnPage": 0,
-      "bounceRate": 1,
+      "bounceRate": 0,
       "totalSessions": 1
     }
   },
