@@ -223,6 +223,14 @@
       "slug": "retail-pos-compliance-pakistan-fbr-penalties-guide",
       "value": 100,
       "source": "direct"
+    },
+    {
+      "id": "eng-mxtf8hf0-mx25",
+      "ts": "2026-12-18T20:08:56.364Z",
+      "type": "bounce",
+      "slug": "billing-software-clothing-store-lahore",
+      "value": 1,
+      "source": "direct"
     }
   ],
   "summary": {
@@ -272,6 +280,12 @@
       "avgScrollDepth": 100,
       "avgTimeOnPage": 0,
       "bounceRate": 0,
+      "totalSessions": 1
+    },
+    "billing-software-clothing-store-lahore": {
+      "avgScrollDepth": 0,
+      "avgTimeOnPage": 0,
+      "bounceRate": 1,
       "totalSessions": 1
     }
   },
