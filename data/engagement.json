@@ -231,6 +231,14 @@
       "slug": "billing-software-clothing-store-lahore",
       "value": 0,
       "source": "direct"
+    },
+    {
+      "id": "eng-my007auz-6yd6",
+      "ts": "2026-12-23T10:42:30.203Z",
+      "type": "scroll_depth",
+      "slug": "how-to-generate-fbr-qr-invoices-in-pakistan-step-by-step-guide",
+      "value": 100,
+      "source": "direct"
     }
   ],
   "summary": {
@@ -284,6 +292,12 @@
     },
     "billing-software-clothing-store-lahore": {
       "avgScrollDepth": 0,
+      "avgTimeOnPage": 0,
+      "bounceRate": 0,
+      "totalSessions": 1
+    },
+    "how-to-generate-fbr-qr-invoices-in-pakistan-step-by-step-guide": {
+      "avgScrollDepth": 100,
       "avgTimeOnPage": 0,
       "bounceRate": 0,
       "totalSessions": 1
