@@ -239,6 +239,14 @@
       "slug": "how-to-generate-fbr-qr-invoices-in-pakistan-step-by-step-guide",
       "value": 100,
       "source": "direct"
+    },
+    {
+      "id": "eng-my1crwm8-uikf",
+      "ts": "2026-12-24T09:22:13.088Z",
+      "type": "scroll_depth",
+      "slug": "best-pos-software-pakistan-fbr-compliant-2026",
+      "value": 100,
+      "source": "direct"
     }
   ],
   "summary": {
@@ -297,6 +305,12 @@
       "totalSessions": 1
     },
     "how-to-generate-fbr-qr-invoices-in-pakistan-step-by-step-guide": {
+      "avgScrollDepth": 100,
+      "avgTimeOnPage": 0,
+      "bounceRate": 0,
+      "totalSessions": 1
+    },
+    "best-pos-software-pakistan-fbr-compliant-2026": {
       "avgScrollDepth": 100,
       "avgTimeOnPage": 0,
       "bounceRate": 0,
