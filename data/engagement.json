@@ -255,6 +255,14 @@
       "slug": "fbr-pos-system-for-restaurants-in-pakistan-what-you-must-know-in-2026",
       "value": 100,
       "source": "direct"
+    },
+    {
+      "id": "eng-my4np19s-lf41",
+      "ts": "2026-12-26T16:51:13.457Z",
+      "type": "scroll_depth",
+      "slug": "fbr-credit-debit-note-sales-return-72-hour-rule",
+      "value": 100,
+      "source": "direct"
     }
   ],
   "summary": {
@@ -325,6 +333,12 @@
       "totalSessions": 1
     },
     "fbr-pos-system-for-restaurants-in-pakistan-what-you-must-know-in-2026": {
+      "avgScrollDepth": 100,
+      "avgTimeOnPage": 0,
+      "bounceRate": 0,
+      "totalSessions": 1
+    },
+    "fbr-credit-debit-note-sales-return-72-hour-rule": {
       "avgScrollDepth": 100,
       "avgTimeOnPage": 0,
       "bounceRate": 0,
