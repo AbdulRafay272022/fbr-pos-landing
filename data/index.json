@@ -1,5 +1,50 @@
 [
   {
+    "slug": "fbr-credit-debit-note-sales-return-72-hour-rule",
+    "title": "FBR Sales Returns: Credit Notes, Debit Notes and the 72-Hour Rule",
+    "metaDescription": "Learn when to edit an FBR e-invoice within 72 hours, when to use a credit or debit note, and how to record sales returns correctly.",
+    "keywords": [
+      "FBR credit note",
+      "FBR debit note",
+      "cancel FBR invoice",
+      "FBR 72 hour rule",
+      "sales return FBR invoice",
+      "amend FBR e-invoice after 72 hours",
+      "rule 22 sales tax 180 days"
+    ],
+    "faqs": [
+      {
+        "question": "Can I cancel an FBR invoice within 72 hours?",
+        "answer": "Yes, if the cancellation corrects a bona fide mistake and is done through the Board's system within 72 hours of the invoice being generated, under STGO 01 of 2026."
+      },
+      {
+        "question": "What happens if I find an error after 72 hours?",
+        "answer": "You need prior approval from the concerned Commissioner Inland Revenue. FBR provides an application in IRIS, but invoices already linked to Annexure-C are not eligible."
+      },
+      {
+        "question": "Who issues the debit note when goods are returned?",
+        "answer": "A registered buyer issues the debit note to the supplier. For an unregistered buyer, the supplier issues a credit note, which the rules make subject to the Commissioner's prior approval."
+      },
+      {
+        "question": "What is the time limit for a credit or debit note?",
+        "answer": "For tax adjustment, the note must generally be issued within 180 days of the supply. The Commissioner may extend this by a further 180 days at the supplier's request, with written reasons."
+      },
+      {
+        "question": "Can I file my sales tax return while an amendment is pending?",
+        "answer": "IRIS blocks submission of Annexure-C while the application is awaiting a decision, so raise corrections well before your filing date."
+      },
+      {
+        "question": "Can I just delete the bill from my POS?",
+        "answer": "No. Deleting a local record does not correct an invoice already reported to FBR. Use the permitted edit or cancellation route, or issue the appropriate note."
+      }
+    ],
+    "publishedAt": "2026-12-26T16:02:38.514Z",
+    "readTime": 9,
+    "version": 1,
+    "authorName": "Phelix ERP Team",
+    "lastUpdated": "2026-12-26T16:02:38.514Z"
+  },
+  {
     "slug": "best-fbr-pos-system-for-restaurant-in-multan",
     "title": "Best FBR POS System For Restaurant In Multan",
     "metaDescription": "Best FBR POS System For Restaurant In Multan — a practical, up-to-date guide.",
