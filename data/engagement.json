@@ -329,11 +329,11 @@
       "source": "direct"
     },
     {
-      "id": "eng-my4nrba7-cojq",
-      "ts": "2026-12-26T16:52:59.743Z",
-      "type": "scroll_depth",
+      "id": "eng-my4nrb9e-7tjv",
+      "ts": "2026-12-26T16:52:59.714Z",
+      "type": "exit",
       "slug": "fbr-credit-debit-note-sales-return-72-hour-rule",
-      "value": 100,
+      "value": 0,
       "source": "direct"
     }
   ],
@@ -414,7 +414,7 @@
       "avgScrollDepth": 100,
       "avgTimeOnPage": 93,
       "bounceRate": 0,
-      "totalSessions": 6
+      "totalSessions": 5
     }
   },
   "lastTrimmedAt": null
