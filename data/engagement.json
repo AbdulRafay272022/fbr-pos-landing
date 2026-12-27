@@ -335,6 +335,14 @@
       "slug": "fbr-credit-debit-note-sales-return-72-hour-rule",
       "value": 0,
       "source": "direct"
+    },
+    {
+      "id": "eng-my5mndbm-b3x6",
+      "ts": "2026-12-27T09:09:42.322Z",
+      "type": "scroll_depth",
+      "slug": "retail-inventory-management-fbr-pos-pakistan",
+      "value": 100,
+      "source": "direct"
     }
   ],
   "summary": {
@@ -415,6 +423,12 @@
       "avgTimeOnPage": 93,
       "bounceRate": 0,
       "totalSessions": 5
+    },
+    "retail-inventory-management-fbr-pos-pakistan": {
+      "avgScrollDepth": 100,
+      "avgTimeOnPage": 0,
+      "bounceRate": 0,
+      "totalSessions": 1
     }
   },
   "lastTrimmedAt": null
