@@ -343,6 +343,14 @@
       "slug": "retail-inventory-management-fbr-pos-pakistan",
       "value": 100,
       "source": "direct"
+    },
+    {
+      "id": "eng-my71ttvw-sgp4",
+      "ts": "2026-12-28T09:02:24.140Z",
+      "type": "scroll_depth",
+      "slug": "how-to-register-pos-fbr-pakistan-step-by-step",
+      "value": 100,
+      "source": "direct"
     }
   ],
   "summary": {
@@ -425,6 +433,12 @@
       "totalSessions": 5
     },
     "retail-inventory-management-fbr-pos-pakistan": {
+      "avgScrollDepth": 100,
+      "avgTimeOnPage": 0,
+      "bounceRate": 0,
+      "totalSessions": 1
+    },
+    "how-to-register-pos-fbr-pakistan-step-by-step": {
       "avgScrollDepth": 100,
       "avgTimeOnPage": 0,
       "bounceRate": 0,
