@@ -1,5 +1,50 @@
 [
   {
+    "slug": "further-tax-unregistered-buyers-pos-invoice-pakistan",
+    "title": "Further Tax on Unregistered Buyers: When Your POS Should Add 4%",
+    "metaDescription": "Learn when to charge 4% further tax on unregistered or inactive buyers, when retail sales are excluded, and how to set up your POS invoices.",
+    "keywords": [
+      "further tax Pakistan",
+      "further tax on unregistered buyers",
+      "section 3(1A) Sales Tax Act",
+      "SRO 648 further tax",
+      "further tax on POS invoice",
+      "active taxpayer list sales tax",
+      "CNIC on sales tax invoice"
+    ],
+    "faqs": [
+      {
+        "question": "What is the further tax rate in Pakistan?",
+        "answer": "It is 4% under section 3(1A) of the Sales Tax Act, 1990, raised from 3% by the Finance Act, 2023. It is charged in addition to the applicable sales tax."
+      },
+      {
+        "question": "Do retailers charge further tax to ordinary customers?",
+        "answer": "Supplies by retailers to end consumers are excluded under SRO 648(I)/2013. A sale to a business buying for resale is not a sale to an end consumer."
+      },
+      {
+        "question": "Does further tax apply if the buyer has an STRN?",
+        "answer": "It can. If the buyer is registered but not an active taxpayer, further tax applies unless the supply is excluded."
+      },
+      {
+        "question": "Does taking the buyer's CNIC remove further tax?",
+        "answer": "No. CNIC or NTN is an invoice requirement. It does not make an unregistered buyer registered for sales tax."
+      },
+      {
+        "question": "When is a CNIC or NTN needed on a retail invoice?",
+        "answer": "The retailer exception covers sales to ordinary consumers where the value including sales tax does not exceed Rs 100,000. Above that, record the unregistered buyer's CNIC or NTN."
+      },
+      {
+        "question": "How can I check whether a buyer is active?",
+        "answer": "Check FBR's Sales Tax Active Taxpayer List or use the online verification tools on the FBR website, and keep a record of the date and result."
+      }
+    ],
+    "publishedAt": "2026-12-28T11:31:13.925Z",
+    "readTime": 8,
+    "version": 1,
+    "authorName": "Phelix ERP Team",
+    "lastUpdated": "2026-12-28T11:31:13.925Z"
+  },
+  {
     "slug": "fbr-credit-debit-note-sales-return-72-hour-rule",
     "title": "FBR Sales Returns: Credit Notes, Debit Notes and the 72-Hour Rule",
     "metaDescription": "Learn when to edit an FBR e-invoice within 72 hours, when to use a credit or debit note, and how to record sales returns correctly.",
