@@ -1,5 +1,50 @@
 [
   {
+    "slug": "third-schedule-items-pos-billing-retail-price-sales-tax",
+    "title": "Third Schedule Items on Your POS: Billing Sales Tax on Retail Price",
+    "metaDescription": "Learn how to bill Third Schedule goods on your POS, calculate 18% sales tax on retail price and avoid FBR digital invoice errors.",
+    "keywords": [
+      "third schedule items sales tax Pakistan",
+      "sales tax on retail price",
+      "3rd Schedule Goods digital invoicing",
+      "fixedNotifiedValueOrRetailPrice",
+      "STGO 8 of 2026",
+      "POS tax setup Pakistan",
+      "FBR error 0090"
+    ],
+    "faqs": [
+      {
+        "question": "What is the sales tax rate on Third Schedule goods?",
+        "answer": "The standard treatment is 18% of the retail price under section 3(2)(a) of the Sales Tax Act, 1990. Check for any specific notification or exception that applies to your product."
+      },
+      {
+        "question": "Does a discount reduce the sales tax on a Third Schedule item?",
+        "answer": "A lower selling price does not by itself change the tax base, because the tax is tied to the retail price. Confirm the treatment of your particular offers with a tax adviser."
+      },
+      {
+        "question": "Does the retail price include sales tax?",
+        "answer": "No. The legal definition includes other duties, charges and taxes but excludes sales tax. A total shown to customers may include it, so check which figure you are entering."
+      },
+      {
+        "question": "Who prints the retail price on the product?",
+        "answer": "The manufacturer prints it for local goods and the importer for imported goods, together with the sales tax amount."
+      },
+      {
+        "question": "Why am I getting FBR error 0090?",
+        "answer": "It indicates that the fixed or notified value or retail price is missing. Check the item master, the sale type and whether your integration sends the field."
+      },
+      {
+        "question": "Is footwear always taxed on retail price?",
+        "answer": "No. Supplies by registered manufacturers through their own FBR integrated, POS-compliant outlets are excluded. Review General Order 11 of 2026 and its corrigendum for the exact conditions."
+      }
+    ],
+    "publishedAt": "2026-12-30T10:46:52.745Z",
+    "readTime": 9,
+    "version": 1,
+    "authorName": "Phelix ERP Team",
+    "lastUpdated": "2026-12-30T10:46:52.745Z"
+  },
+  {
     "slug": "further-tax-unregistered-buyers-pos-invoice-pakistan",
     "title": "Further Tax on Unregistered Buyers: When Your POS Should Add 4%",
     "metaDescription": "Learn when to charge 4% further tax on unregistered or inactive buyers, when retail sales are excluded, and how to set up your POS invoices.",
