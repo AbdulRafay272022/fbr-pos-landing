@@ -351,6 +351,14 @@
       "slug": "how-to-register-pos-fbr-pakistan-step-by-step",
       "value": 100,
       "source": "direct"
+    },
+    {
+      "id": "eng-mybwdfer-stk2",
+      "ts": "2026-12-31T18:28:31.683Z",
+      "type": "scroll_depth",
+      "slug": "third-schedule-items-pos-billing-retail-price-sales-tax",
+      "value": 48,
+      "source": "direct"
     }
   ],
   "summary": {
@@ -440,6 +448,12 @@
     },
     "how-to-register-pos-fbr-pakistan-step-by-step": {
       "avgScrollDepth": 100,
+      "avgTimeOnPage": 0,
+      "bounceRate": 0,
+      "totalSessions": 1
+    },
+    "third-schedule-items-pos-billing-retail-price-sales-tax": {
+      "avgScrollDepth": 48,
       "avgTimeOnPage": 0,
       "bounceRate": 0,
       "totalSessions": 1
