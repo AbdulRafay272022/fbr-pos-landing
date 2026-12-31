@@ -879,6 +879,14 @@
       "slug": "third-schedule-items-pos-billing-retail-price-sales-tax",
       "value": 750,
       "source": "direct"
+    },
+    {
+      "id": "eng-mybxwm20-5u8q",
+      "ts": "2026-12-31T19:11:26.376Z",
+      "type": "time_on_page",
+      "slug": "third-schedule-items-pos-billing-retail-price-sales-tax",
+      "value": 780,
+      "source": "direct"
     }
   ],
   "summary": {
@@ -974,9 +982,9 @@
     },
     "third-schedule-items-pos-billing-retail-price-sales-tax": {
       "avgScrollDepth": 45.5,
-      "avgTimeOnPage": 518,
+      "avgTimeOnPage": 522,
       "bounceRate": 0,
-      "totalSessions": 64
+      "totalSessions": 65
     }
   },
   "lastTrimmedAt": null
