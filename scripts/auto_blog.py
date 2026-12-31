@@ -57,6 +57,10 @@ Choose the topic yourself:
 - poolKeyword: the exact keyword you used from data/keywords.json, or "" if none.
 
 Rules:
+- Write for a busy shop owner, not an accountant: short sentences, everyday words, and
+  explain each tax term in plain words the first time.
+- Link to at least one official page on fbr.gov.pk that supports a key rule. Use only a
+  URL that WebSearch returned, never one you made up.
 - 1,500 to 1,800 words of specific, useful English content.
 - content is HTML only: p, h2, h3, ul, ol, li, table, strong, a. No h1, scripts or markdown.
 - Open with a 40 to 60 word direct answer. Use 5 to 7 h2 sections, one table and one
@@ -103,6 +107,8 @@ def check(blog, existing):
         problems.append("give 5 to 8 faqs")
     if re.search(r"<\s*(script|iframe|style|object|embed)|\son\w+\s*=|javascript:", html, re.I):
         problems.append("content has scripts or unsafe HTML")
+    if not re.search(r'href="https?://([\w-]+\.)*fbr\.gov\.pk/', html):
+        problems.append("add a link to an official fbr.gov.pk page")
     links = set(re.findall(r'href="/blog/([^"#?]+)', html))
     if not links or links - existing:
         problems.append(f"internal links missing or not real: {sorted(links - existing)}")
@@ -136,7 +142,7 @@ def main():
     existing = {b["slug"] for b in index}
 
     prompt = PROMPT
-    for _ in range(2):
+    for _ in range(3):
         blog = asyncio.run(ask_claude(prompt))
         problems = check(blog, existing)
         if not problems:
