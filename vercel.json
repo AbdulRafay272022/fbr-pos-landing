@@ -7,11 +7,13 @@
     "app/api/refresh-content/route.ts":  { "maxDuration": 120 },
     "app/api/generate-landing/route.ts": { "maxDuration": 120 },
     "app/api/generate-programmatic/route.ts": { "maxDuration": 120 },
-    "app/api/seo/full-audit/route.ts":   { "maxDuration": 300 }
+    "app/api/seo/full-audit/route.ts":   { "maxDuration": 300 },
+    "app/api/seo/check-index/route.ts":  { "maxDuration": 300 }
   },
   "crons": [
     { "path": "/api/pre-brief",      "schedule": "0 1 * * *" },
     { "path": "/api/agent",          "schedule": "0 2 * * *" },
-    { "path": "/api/seo/full-audit", "schedule": "0 4 * * 1" }
+    { "path": "/api/seo/full-audit", "schedule": "0 4 * * 1" },
+    { "path": "/api/seo/check-index", "schedule": "0 5 * * 1" }
   ]
 }

@@ -3,6 +3,7 @@
  *
  * Generates robots.txt dynamically.
  * Blocks API routes, admin routes, and internal data endpoints.
+ * Every crawler is welcome elsewhere, AI ones included (ChatGPT, Claude, Perplexity).
  * Points crawlers to the sitemap.
  */
 
@@ -21,13 +22,6 @@ export default function robots(): MetadataRoute.Robots {
           "/admin/",
           "/_next/",
         ],
-      },
-      {
-        // Block pure AI training scrapers, but keep Google-Extended allowed.
-        // Google-Extended powers AI Overviews — the 30-40% of search results
-        // that show AI summaries. Blocking it cuts you out of that traffic.
-        userAgent: ["GPTBot", "CCBot", "anthropic-ai", "ClaudeBot", "PerplexityBot"],
-        disallow: "/",
       },
     ],
     sitemap: `${base}/sitemap.xml`,

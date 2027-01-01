@@ -99,13 +99,15 @@ async function getAccessTokenJwt(clientEmail: string, privateKeyPem: string): Pr
 
 // ─── Auto-detect auth method ──────────────────────────────────────────────────
 
-async function getAccessToken(opts: {
+export interface GscAuth {
   clientEmail?: string;
   privateKey?:  string;
   clientId?:    string;
   clientSecret?:string;
   refreshToken?:string;
-}): Promise<string> {
+}
+
+export async function getAccessToken(opts: GscAuth): Promise<string> {
   // Prefer OAuth2 refresh token (works with personal accounts)
   if (opts.clientId && opts.clientSecret && opts.refreshToken) {
     return getAccessTokenOAuth2(opts.clientId, opts.clientSecret, opts.refreshToken);
