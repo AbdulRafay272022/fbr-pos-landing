@@ -50,7 +50,7 @@ const CTA_VARIANTS: CtaVariant[] = [
   },
   {
     id:         "social-proof-1",
-    headline:   "Join 500+ Businesses Already Compliant",
+    headline:   "Join 25+ Businesses Already Compliant",
     subtext:    "From Karachi to Lahore, Pakistan's fastest-growing retailers trust Phelix ERP for FBR compliance.",
     buttonText: "See How It Works",
     emoji:      "✅",
@@ -82,7 +82,7 @@ const CTA_VARIANTS: CtaVariant[] = [
   },
   {
     id:         "local-trust-1",
-    headline:   "Pakistan's #1 FBR-Certified POS System",
+    headline:   "FBR-Integrated POS System for Pakistan",
     subtext:    "Trusted by restaurants, pharmacies, retail stores, and distributors across all major cities.",
     buttonText: "Book WhatsApp Demo",
     emoji:      "🇵🇰",

@@ -20,7 +20,7 @@ export const runtime = "edge";
 export async function GET(req: Request) {
   const { searchParams } = new URL(req.url);
   const title = (searchParams.get("title") ?? "Phelix ERP — FBR POS System Pakistan").slice(0, 140);
-  const badge = (searchParams.get("badge") ?? "FBR Certified").slice(0, 40);
+  const badge = (searchParams.get("badge") ?? "FBR Integrated").slice(0, 40);
   const subtitle = (searchParams.get("subtitle") ?? "Pakistan's Senior FBR-Compliant POS").slice(0, 120);
 
   return new ImageResponse(

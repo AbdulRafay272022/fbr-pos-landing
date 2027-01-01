@@ -148,7 +148,7 @@ The content HTML must include:
 6. FINAL CTA:
 <section style="background:#F97316;padding:44px;border-radius:16px;text-align:center;color:#fff;margin:32px 0;">
   <h2 style="color:#fff;margin-bottom:14px;">Get Started in ${city} Today</h2>
-  <p style="color:#FFF7ED;margin-bottom:20px;">Join hundreds of ${city} ${industry} businesses already using ${siteName}. Setup in 24 hours, FBR certified.</p>
+  <p style="color:#FFF7ED;margin-bottom:20px;">${siteName} for ${city} ${industry} businesses. Setup in 24 hours, integrated with FBR.</p>
   <a href="${ctaUrl}" style="display:inline-block;background:#fff;color:#F97316;padding:14px 32px;border-radius:8px;font-weight:800;text-decoration:none;" data-cta-id="prog-end" data-cta-pos="end">💬 Book Your Free ${city} Demo</a>
 </section>
 

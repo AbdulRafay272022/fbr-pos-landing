@@ -136,7 +136,7 @@ export default function ContactPage() {
               </div>
               <div>
                 <div className="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-1">FBR Certification</div>
-                <div className="text-sm text-gray-600">FBR Digital Invoicing System — Certified POS Provider</div>
+                <div className="text-sm text-gray-600">FBR Digital Invoicing System — Integrated POS Provider</div>
               </div>
             </div>
             <div className="space-y-4">
@@ -171,7 +171,7 @@ export default function ContactPage() {
           <Link href="/terms" className="hover:text-gray-700 no-underline">Terms</Link>
           <Link href="/blog" className="hover:text-gray-700 no-underline">Blog</Link>
         </div>
-        <p className="text-xs text-gray-400">© 2026 Phelix ERP · FBR Certified POS System · Pakistan</p>
+        <p className="text-xs text-gray-400">© 2026 Phelix ERP · FBR Integrated POS System · Pakistan</p>
       </footer>
 
     </div>

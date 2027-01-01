@@ -1032,7 +1032,7 @@
     "faqs": [
       {
         "question": "What is the sales tax rate in Pakistan 2025?",
-        "answer": "The sales tax rate in Pakistan 2025 is 17%."
+        "answer": "The sales tax rate in Pakistan 2025 is 18%."
       },
       {
         "question": "How do I register for sales tax in Pakistan?",
@@ -1063,7 +1063,7 @@
       "photographerUrl": "https://www.pexels.com/@niepoddawajsie-pl-luk-2156505622",
       "pexelsUrl": "https://www.pexels.com/photo/polish-banknotes-with-invoices-and-calculator-38783385/"
     },
-    "lastUpdated": "2026-08-06T02:58:38.901Z"
+    "lastUpdated": "2027-01-01T23:33:21.392Z"
   },
   {
     "slug": "fbr-extends-e-invoice-integration-deadline",
@@ -3752,7 +3752,7 @@
     ],
     "publishedAt": "2026-05-06T09:25:57.687Z",
     "readTime": 8,
-    "lastUpdated": "2026-05-07T02:09:58.801Z",
+    "lastUpdated": "2027-01-01T23:33:21.392Z",
     "version": 2,
     "pinnedTitle": true,
     "faqs": [
@@ -3828,7 +3828,7 @@
     ],
     "publishedAt": "2026-05-03T09:44:49.620Z",
     "readTime": 8,
-    "lastUpdated": "2026-05-07T02:09:58.271Z",
+    "lastUpdated": "2027-01-01T23:33:21.392Z",
     "version": 2,
     "pinnedTitle": true,
     "faqs": [
@@ -3962,7 +3962,7 @@
         "answer": "Restaurants must retain copies of all issued invoices for at least five years. They must also keep records of all sales data as submitted to FBR IRIS, monthly sales tax returns, and documentation of any corrections or credit notes issued."
       }
     ],
-    "lastUpdated": "2026-05-08T02:59:49.173Z",
+    "lastUpdated": "2027-01-01T23:33:21.392Z",
     "version": 2,
     "pinnedTitle": true,
     "cluster": "pos-by-industry"
@@ -4017,7 +4017,7 @@
     "faqs": [
       {
         "question": "Are all medicines subject to sales tax at pharmacies in Pakistan?",
-        "answer": "No. Many pharmaceutical products are exempt from sales tax or zero-rated under Pakistani tax law. Life-saving drugs and basic medications are typically exempt. Your POS system must be configured with the correct tax status for each product category — applying 17% to exempt items overcharges patients and creates incorrect FBR submissions."
+        "answer": "No. Many pharmaceutical products are exempt from sales tax or zero-rated under Pakistani tax law. Life-saving drugs and basic medications are typically exempt. Your POS system must be configured with the correct tax status for each product category — applying 18% to exempt items overcharges patients and creates incorrect FBR submissions."
       },
       {
         "question": "Does a small neighbourhood pharmacy (medical store) need FBR POS integration?",
@@ -4109,7 +4109,7 @@
       },
       {
         "question": "Do all items on an invoice need sales tax applied?",
-        "answer": "No. Pakistani tax law has multiple categories — standard 17% GST, reduced rates for certain items, and zero-rated or exempt categories (like basic foodstuffs and medicines). Your POS must be configured with the correct rate for each product line you sell."
+        "answer": "No. Pakistani tax law has multiple categories — standard 18% GST, reduced rates for certain items, and zero-rated or exempt categories (like basic foodstuffs and medicines). Your POS must be configured with the correct rate for each product line you sell."
       }
     ],
     "pinnedTitle": true,
@@ -4146,7 +4146,7 @@
       },
       {
         "question": "Does FBR POS software need to handle multiple tax rates?",
-        "answer": "Yes. Pakistani businesses sell products across different tax categories — standard 17% GST, reduced rates for certain food and pharmaceutical items, and zero-rated or exempt categories. Your POS software must correctly apply the right rate to each product line."
+        "answer": "Yes. Pakistani businesses sell products across different tax categories — standard 18% GST, reduced rates for certain food and pharmaceutical items, and zero-rated or exempt categories. Your POS software must correctly apply the right rate to each product line."
       }
     ],
     "pinnedTitle": true,

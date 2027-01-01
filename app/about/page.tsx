@@ -99,7 +99,7 @@ export default function AboutPage() {
               },
               {
                 title: "QR Invoice Generation",
-                desc: "FBR-certified QR codes on every invoice. Customers can scan and verify on FBR portal.",
+                desc: "FBR-verifiable QR codes on every invoice. Customers can scan and verify on FBR portal.",
               },
               {
                 title: "HS Code & UOM Validation",
@@ -192,7 +192,7 @@ export default function AboutPage() {
           </Link>
         </div>
         <div className="mt-6 text-xs text-white/40">
-          <p>Phelix ERP · Pakistan · FBR Certified POS System</p>
+          <p>Phelix ERP · Pakistan · FBR Integrated POS System</p>
           <p className="mt-1">
             Facebook:{" "}
             <a
@@ -217,7 +217,7 @@ export default function AboutPage() {
           <Link href="/terms" className="hover:text-gray-700 no-underline">Terms</Link>
           <Link href="/blog" className="hover:text-gray-700 no-underline">Blog</Link>
         </div>
-        <p className="text-xs text-gray-400">© 2026 Phelix ERP · FBR Certified POS System · Pakistan</p>
+        <p className="text-xs text-gray-400">© 2026 Phelix ERP · FBR Integrated POS System · Pakistan</p>
       </footer>
 
     </div>

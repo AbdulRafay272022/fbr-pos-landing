@@ -156,7 +156,7 @@ The content HTML must include ALL of these sections in order:
 4. TRUST SIGNALS SECTION:
 <section style="background:#F8FAFC;padding:40px;border-radius:12px;margin:40px 0;">
   <h2>Why [${siteConfig.country}] Businesses Trust ${siteConfig.name}</h2>
-  [3 stat boxes with numbers: e.g. "500+ Businesses", "99.9% Uptime", "FBR Certified"]
+  [3 stat boxes with numbers: e.g. "25+ Businesses", "24-hour Setup", "FBR Integrated"]
   [2–3 sentences of social proof copy]
 </section>
 

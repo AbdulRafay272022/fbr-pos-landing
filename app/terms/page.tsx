@@ -57,7 +57,7 @@ export default function TermsPage() {
             </ul>
             <p className="mt-3">
               Our Services are designed for businesses operating as Tier-1 retailers or
-              any business required by FBR to integrate a certified POS system.
+              any business required by FBR to integrate its POS system.
             </p>
           </section>
 
@@ -77,7 +77,7 @@ export default function TermsPage() {
           <section>
             <h2 className="text-lg font-bold text-[#1A1D27] mb-3">4. FBR Compliance</h2>
             <p>
-              Phelix ERP is a certified POS integration solution. We submit invoices to
+              Phelix ERP is a POS integration solution. We submit invoices to
               FBR IRIS on your behalf using the technical specifications provided by FBR.
               However:
             </p>

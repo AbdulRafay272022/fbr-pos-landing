@@ -118,7 +118,7 @@ const plans = [
     price: "PKR 4,000",
     period: "per month",
     desc: "Ideal for multi-user shops and growing businesses.",
-    features: ["3 POS terminals", "FBR e-invoicing", "Full inventory + reports", "Priority support", "Staff accounts"],
+    features: ["3 POS terminals", "FBR e-invoicing", "Multi-branch", "Full inventory + reports", "Priority support", "Staff accounts"],
     featured: true,
   },
   {
@@ -153,7 +153,7 @@ const screenshotTabs = [
     src: "/screenshot-invoice.png",
     alt: "Phelix ERP Sales Invoice with FBR QR code and IRIS integration",
     caption: "Real-time FBR Invoice with QR code — submitted to IRIS automatically",
-    badge: "FBR Certified",
+    badge: "FBR Integrated",
     badgeColor: "#16A34A",
   },
   {
@@ -289,7 +289,7 @@ export default function LandingPage() {
         <section className="bg-white border-b border-gray-100 text-center px-6 py-20 md:py-28">
           <div className="inline-flex items-center gap-2 bg-orange-50 border border-orange-200 rounded-full px-4 py-1.5 text-xs font-semibold text-orange-700 mb-6">
             <span className="w-1.5 h-1.5 rounded-full bg-[#F97316] inline-block" />
-            FBR Certified e-Invoicing System — Setup in 24 Hours
+            FBR Integrated e-Invoicing System — Setup in 24 Hours
           </div>
           <div className="mt-2 text-xs text-red-500 font-semibold mb-4">
             ⚠ FBR compliance is now mandatory — avoid penalties by going live today
@@ -473,7 +473,7 @@ export default function LandingPage() {
             {/* Left — text */}
             <div className="flex-1">
               <div className="inline-flex items-center gap-2 bg-green-50 border border-green-200 rounded-full px-4 py-1.5 text-xs font-semibold text-green-700 mb-5">
-                <span>✅</span> FBR Digital Invoicing System — Certified
+                <span>✅</span> FBR Digital Invoicing System — Integrated
               </div>
               <h2 className="text-2xl md:text-3xl font-extrabold text-[#1A1D27] tracking-tight mb-4">
                 Every sale generates a<br />
@@ -488,7 +488,7 @@ export default function LandingPage() {
                 {[
                   "FBR Invoice Number assigned automatically",
                   "QR code verifiable by customer on FBR website",
-                  "GST calculated correctly — 17% or custom rate",
+                  "GST calculated correctly — 18% standard or custom rate",
                   "Amount in words auto-generated in PKR",
                   "Printable PDF + WhatsApp to customer in one click",
                   "All invoices stored in cloud — audit-ready anytime",
@@ -525,7 +525,7 @@ export default function LandingPage() {
                 />
               </div>
               <p className="text-xs text-center text-gray-400 mt-3">
-                Actual Phelix ERP invoice — FBR Digital Invoicing System certified
+                Actual Phelix ERP invoice — sent to the FBR Digital Invoicing System
               </p>
             </div>
           </div>
@@ -824,7 +824,7 @@ export default function LandingPage() {
             Don&apos;t risk penalties — go FBR compliant today
           </p>
           <p className="text-sm text-white/60 mb-8 leading-relaxed mt-3">
-            Setup in 24 hours · Easy to use · No technical skills needed · FBR certified
+            Setup in 24 hours · Easy to use · No technical skills needed · FBR integrated
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
@@ -912,7 +912,7 @@ export default function LandingPage() {
               ))}
             </nav>
             <p className="text-xs text-gray-400 text-center">
-              © 2026 Phelix ERP · FBR Certified POS System · Pakistan
+              © 2026 Phelix ERP · FBR Integrated POS System · Pakistan
             </p>
           </div>
         </footer>
