@@ -1289,12 +1289,12 @@
       "source": "direct"
     },
     {
-      "id": "eng-myde13lg-ksa0",
-      "ts": "2027-01-01T19:30:35.764Z",
-      "type": "scroll_depth",
-      "slug": "fbr-pos-compliance-wholesale-distributors-pakistan",
-      "value": 100,
-      "source": "phelixerp.online"
+      "id": "eng-myde14br-6yyt",
+      "ts": "2027-01-01T19:30:36.711Z",
+      "type": "exit",
+      "slug": "third-schedule-items-pos-billing-retail-price-sales-tax",
+      "value": 0,
+      "source": "direct"
     }
   ],
   "summary": {
