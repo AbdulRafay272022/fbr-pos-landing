@@ -1,7 +1,7 @@
 /**
  * GET /api/seo/check-index
  *
- * Weekly cron: inspects every sitemap URL in Google Search Console and saves
+ * Daily cron: inspects every sitemap URL in Google Search Console and saves
  * the result to data/index-status.json. Read-only towards Google.
  */
 

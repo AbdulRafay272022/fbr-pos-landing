@@ -14,6 +14,6 @@
     { "path": "/api/pre-brief",      "schedule": "0 1 * * *" },
     { "path": "/api/agent",          "schedule": "0 2 * * *" },
     { "path": "/api/seo/full-audit", "schedule": "0 4 * * 1" },
-    { "path": "/api/seo/check-index", "schedule": "0 5 * * 1" }
+    { "path": "/api/seo/check-index", "schedule": "0 0 * * *" }
   ]
 }
