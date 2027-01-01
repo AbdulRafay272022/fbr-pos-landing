@@ -1111,6 +1111,14 @@
       "slug": "fbr-pos-compliance-wholesale-distributors-pakistan",
       "value": 100,
       "source": "phelixerp.online"
+    },
+    {
+      "id": "eng-myddtoej-nw8y",
+      "ts": "2027-01-01T19:24:49.483Z",
+      "type": "time_on_page",
+      "slug": "third-schedule-items-pos-billing-retail-price-sales-tax",
+      "value": 227,
+      "source": "direct"
     }
   ],
   "summary": {
@@ -1206,9 +1214,9 @@
     },
     "third-schedule-items-pos-billing-retail-price-sales-tax": {
       "avgScrollDepth": 57.9,
-      "avgTimeOnPage": 604,
+      "avgTimeOnPage": 600,
       "bounceRate": 0,
-      "totalSessions": 84
+      "totalSessions": 85
     },
     "fbr-pos-compliance-wholesale-distributors-pakistan": {
       "avgScrollDepth": 100,
