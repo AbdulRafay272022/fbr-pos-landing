@@ -135,8 +135,8 @@ export default function ContactPage() {
                 <div className="text-sm text-gray-600">Pakistan</div>
               </div>
               <div>
-                <div className="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-1">FBR Certification</div>
-                <div className="text-sm text-gray-600">FBR Digital Invoicing System — Integrated POS Provider</div>
+                <div className="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-1">FBR Integration</div>
+                <div className="text-sm text-gray-600">Through PRAL, an FBR licensed integrator</div>
               </div>
             </div>
             <div className="space-y-4">

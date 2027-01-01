@@ -101,8 +101,8 @@ export function softwareApplicationSchema() {
 
 export const LANDING_FAQS = [
   {
-    q: "Is Phelix ERP officially FBR approved and compliant?",
-    a: "Yes. Phelix ERP connects directly to the FBR IRIS portal in real time, generating QR-coded invoices for every sale as required by Pakistani law. Our system meets all FBR POS integration requirements under SRO 1006(I)/2019 and subsequent amendments.",
+    q: "How does Phelix ERP connect to FBR?",
+    a: "Phelix ERP sends invoices to FBR in real time through PRAL (Pakistan Revenue Automation Limited), an FBR licensed integrator, and prints a QR code on every invoice. Our system meets all FBR POS integration requirements under SRO 1006(I)/2019 and subsequent amendments.",
   },
   {
     q: "How long does FBR POS setup take with Phelix ERP?",

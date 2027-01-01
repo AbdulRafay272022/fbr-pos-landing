@@ -78,7 +78,7 @@ export default function TermsPage() {
             <h2 className="text-lg font-bold text-[#1A1D27] mb-3">4. FBR Compliance</h2>
             <p>
               Phelix ERP is a POS integration solution. We submit invoices to
-              FBR IRIS on your behalf using the technical specifications provided by FBR.
+              FBR on your behalf through PRAL, an FBR licensed integrator, using the technical specifications provided by FBR.
               However:
             </p>
             <ul className="list-disc pl-5 space-y-2 mt-3">

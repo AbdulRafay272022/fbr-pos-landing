@@ -289,7 +289,7 @@ export default function LandingPage() {
         <section className="bg-white border-b border-gray-100 text-center px-6 py-20 md:py-28">
           <div className="inline-flex items-center gap-2 bg-orange-50 border border-orange-200 rounded-full px-4 py-1.5 text-xs font-semibold text-orange-700 mb-6">
             <span className="w-1.5 h-1.5 rounded-full bg-[#F97316] inline-block" />
-            FBR Integrated e-Invoicing System — Setup in 24 Hours
+            FBR e-Invoicing through PRAL, an FBR licensed integrator — Setup in 24 Hours
           </div>
           <div className="mt-2 text-xs text-red-500 font-semibold mb-4">
             ⚠ FBR compliance is now mandatory — avoid penalties by going live today
@@ -473,7 +473,7 @@ export default function LandingPage() {
             {/* Left — text */}
             <div className="flex-1">
               <div className="inline-flex items-center gap-2 bg-green-50 border border-green-200 rounded-full px-4 py-1.5 text-xs font-semibold text-green-700 mb-5">
-                <span>✅</span> FBR Digital Invoicing System — Integrated
+                <span>✅</span> Connected to FBR through PRAL, an FBR licensed integrator
               </div>
               <h2 className="text-2xl md:text-3xl font-extrabold text-[#1A1D27] tracking-tight mb-4">
                 Every sale generates a<br />
