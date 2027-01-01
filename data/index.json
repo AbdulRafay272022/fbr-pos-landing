@@ -1,5 +1,50 @@
 [
   {
+    "slug": "fbr-strn-suspended-how-to-restore-sales-tax-registration",
+    "title": "FBR Suspended Your STRN? How to Reply and Get It Restored",
+    "metaDescription": "STRN suspended by FBR? Learn the common reasons, notice deadlines, steps to reply and how to work towards restoring your sales tax registration.",
+    "keywords": [
+      "fbr strn suspended how to restore pakistan",
+      "STRN suspended",
+      "sales tax registration suspension",
+      "restore sales tax registration Pakistan",
+      "section 21 Sales Tax Act",
+      "FBR show cause notice",
+      "FBR blacklisting sales tax"
+    ],
+    "faqs": [
+      {
+        "question": "Can FBR suspend my STRN without warning?",
+        "answer": "Yes, in certain cases. The Sales Tax Rules allow suspension through the system without prior notice, for example over serious concerns such as fake invoices or tax fraud. A show cause notice should follow."
+      },
+      {
+        "question": "Will filing my missing returns restore my STRN automatically?",
+        "answer": "Do not assume so. File the returns and pay what is due, then check your order, reply to any notice and confirm your status on FBR's list."
+      },
+      {
+        "question": "Can my buyers claim input tax on my invoices during suspension?",
+        "answer": "Invoices issued during the suspension are not accepted for input tax or refund claims. Speak to your adviser about what this means for particular transactions."
+      },
+      {
+        "question": "Can I be suspended for not connecting my POS to FBR?",
+        "answer": "If you are required to integrate electronic invoicing and fail to do so, yes. FBR's Circular 01 of 2026 says the suspension power now covers this."
+      },
+      {
+        "question": "How long does restoration take?",
+        "answer": "There is no single guaranteed period. The law sets a window for a decision after your reply, but your case depends on the allegation, your evidence and the proceedings."
+      },
+      {
+        "question": "Can I appeal a suspension order?",
+        "answer": "Suspension and blacklisting orders can be appealed to the Commissioner (Appeals), generally within 30 days of receiving the order. Get advice quickly, and do not ignore the show cause notice while considering an appeal."
+      }
+    ],
+    "publishedAt": "2027-01-01T20:58:49.381Z",
+    "readTime": 9,
+    "version": 1,
+    "authorName": "Phelix ERP Team",
+    "lastUpdated": "2027-01-01T20:58:49.381Z"
+  },
+  {
     "slug": "third-schedule-items-pos-billing-retail-price-sales-tax",
     "title": "Third Schedule Items on Your POS: Billing Sales Tax on Retail Price",
     "metaDescription": "Learn how to bill Third Schedule goods on your POS, calculate 18% sales tax on retail price and avoid FBR digital invoice errors.",

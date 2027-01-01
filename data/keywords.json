@@ -9544,8 +9544,8 @@
       "difficulty": "low",
       "priority": 98,
       "cluster": "general-pakistan",
-      "used": false,
-      "usedIn": null,
+      "used": true,
+      "usedIn": "fbr-strn-suspended-how-to-restore-sales-tax-registration",
       "generatedAt": "2026-05-07T02:09:20.087Z"
     },
     {
