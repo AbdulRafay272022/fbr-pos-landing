@@ -23,7 +23,7 @@
 
 import type { MetadataRoute } from "next";
 import { readJsonFromGitHub } from "@/lib/githubApi";
-import type { LandingPageIndex, ProgrammaticPageIndex } from "@/lib/types";
+import { SERVICES } from "@/lib/services";
 
 export const revalidate = 3600; // regenerate hourly
 
@@ -81,12 +81,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority:        0.85,
     },
     {
-      url:             `${base}/pricing`,
-      lastModified:    new Date(),
-      changeFrequency: "monthly",
-      priority:        0.6,
-    },
-    {
       url:             `${base}/contact`,
       lastModified:    new Date(),
       changeFrequency: "monthly",
@@ -130,23 +124,28 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
   ];
 
+  // Only pages that really exist: app/services/[slug] serves exactly this list.
+  staticPages.push(...SERVICES.map((s) => ({
+    url:             `${base}/services/${s.slug}`,
+    lastModified:    new Date(s.updated),
+    changeFrequency: "monthly" as const,
+    priority:        0.9,
+  })));
+
   const token = process.env.GITHUB_TOKEN;
   const owner = process.env.GITHUB_OWNER;
   const repo  = process.env.GITHUB_REPO;
 
   if (!token || !owner || !repo) return staticPages;
 
-  // ── Read all page indices in parallel ─────────────────────────────────────
-  const [blogIndex, landingData, progData] = await Promise.allSettled([
-    readJsonFromGitHub<BlogIndexEntry[]>("data/index.json", token, owner, repo),
-    readJsonFromGitHub<{ pages: LandingPageIndex[] }>("data/landing-index.json", token, owner, repo),
-    readJsonFromGitHub<{ pages: ProgrammaticPageIndex[] }>("data/programmatic-index.json", token, owner, repo),
-  ]);
+  let blogs: BlogIndexEntry[] = [];
+  try {
+    blogs = (await readJsonFromGitHub<BlogIndexEntry[]>("data/index.json", token, owner, repo)) ?? [];
+  } catch {
+    // Keep the static pages if GitHub is unreachable.
+  }
 
   // Blog pages
-  const blogs: BlogIndexEntry[] =
-    blogIndex.status === "fulfilled" ? (blogIndex.value ?? []) : [];
-
   const blogPages: MetadataRoute.Sitemap = blogs.map((blog) => ({
     url:             `${base}/blog/${blog.slug}`,
     lastModified:    new Date(blog.lastUpdated ?? blog.publishedAt),
@@ -154,27 +153,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority:        blogPriority(blog),
   }));
 
-  // Landing pages — high priority (money pages)
-  const landings: LandingPageIndex[] =
-    landingData.status === "fulfilled" ? (landingData.value?.pages ?? []) : [];
-
-  const landingPages: MetadataRoute.Sitemap = landings.map((page) => ({
-    url:             `${base}/services/${page.slug}`,
-    lastModified:    new Date(page.lastUpdated ?? page.publishedAt),
-    changeFrequency: "monthly" as const,
-    priority:        0.85,
-  }));
-
-  // Programmatic pages
-  const progPages: ProgrammaticPageIndex[] =
-    progData.status === "fulfilled" ? (progData.value?.pages ?? []) : [];
-
-  const programmaticPages: MetadataRoute.Sitemap = progPages.map((page) => ({
-    url:             `${base}/locations/${page.slug}`,
-    lastModified:    new Date(page.publishedAt),
-    changeFrequency: "monthly" as const,
-    priority:        0.7,
-  }));
-
-  return [...staticPages, ...landingPages, ...programmaticPages, ...blogPages];
+  return [...staticPages, ...blogPages];
 }

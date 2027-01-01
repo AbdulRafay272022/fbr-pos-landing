@@ -525,7 +525,7 @@ export default function LandingPage() {
                 />
               </div>
               <p className="text-xs text-center text-gray-400 mt-3">
-                Actual Phelix ERP invoice — sent to the FBR Digital Invoicing System
+                Sample Phelix ERP invoice with FBR invoice number and QR code
               </p>
             </div>
           </div>
@@ -894,6 +894,9 @@ export default function LandingPage() {
               {[
                 { label: "Features", href: "#features" },
                 { label: "Pricing", href: "#pricing" },
+                { label: "Pharmacy POS", href: "/services/pos-system-for-pharmacy-pakistan" },
+                { label: "Restaurant POS", href: "/services/pos-system-for-restaurant-pakistan" },
+                { label: "Wholesale ERP", href: "/services/pos-system-for-wholesale-distributors-pakistan" },
                 { label: "Blog", href: "/blog" },
                 { label: "FBR Checker", href: "/fbr-checker" },
                 { label: "About", href: "/about" },

@@ -16,6 +16,12 @@ const nextConfig: NextConfig = {
    */
   async redirects() {
     return [
+      { source: "/pricing", destination: "/#pricing", permanent: true },
+      {
+        source:      "/services/restaurant-billing-software-pakistan",
+        destination: "/services/pos-system-for-restaurant-pakistan",
+        permanent:   true,
+      },
       {
         source:      "/:path*",
         has:         [{ type: "host", value: "www.phelixerp.online" }],
