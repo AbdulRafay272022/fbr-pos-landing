@@ -1199,6 +1199,14 @@
       "slug": "third-schedule-items-pos-billing-retail-price-sales-tax",
       "value": 347,
       "source": "direct"
+    },
+    {
+      "id": "eng-myddwp99-396i",
+      "ts": "2027-01-01T19:27:10.557Z",
+      "type": "time_on_page",
+      "slug": "fbr-pos-compliance-wholesale-distributors-pakistan",
+      "value": 8,
+      "source": "phelixerp.online"
     }
   ],
   "summary": {
@@ -1302,7 +1310,7 @@
       "avgScrollDepth": 100,
       "avgTimeOnPage": 8,
       "bounceRate": 0,
-      "totalSessions": 4
+      "totalSessions": 5
     }
   },
   "lastTrimmedAt": null
