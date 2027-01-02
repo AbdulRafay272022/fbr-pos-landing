@@ -538,38 +538,46 @@
   },
   {
     "slug": "fbr-iris-portal-irisfbrgovpk",
-    "title": "What is FBR IRIS Portal (IRIS.FBR.Gov.PK)?",
-    "metaDescription": "FBR IRIS Portal (IRIS.FBR.Gov.PK) — a practical, up-to-date guide.",
+    "title": "FBR Iris Portal (iris.fbr.gov.pk): Registration, Login and Shop POS Guide",
+    "metaDescription": "Learn how to use FBR's Iris portal for income tax and sales tax registration, fix login problems and get your shop's POS ready for FBR.",
     "keywords": [
-      "fbr iris portal (iris.fbr.gov.pk)",
-      "fbr iris portal (iris.fbr.gov.pk) pakistan",
-      "fbr pos compliance pakistan"
+      "FBR Iris portal",
+      "iris.fbr.gov.pk",
+      "Iris registration",
+      "FBR Iris login",
+      "STRN registration",
+      "FBR POS integration",
+      "Tier-1 retailer"
     ],
     "faqs": [
       {
-        "question": "Do I need special hardware for fbr iris portal (iris.fbr.gov.pk)?",
-        "answer": "No. A compliant POS runs on any Android phone, iPhone, tablet, or laptop. No specialised POS terminals required."
+        "question": "What is the official FBR Iris website?",
+        "answer": "The portal is at iris.fbr.gov.pk. Type the address yourself and check the spelling before entering your password."
       },
       {
-        "question": "What happens if my internet goes down during billing?",
-        "answer": "Transactions are stored locally during outages and automatically sync to FBR IRIS with correct timestamps when connectivity returns."
+        "question": "Is my CNIC the same as my NTN?",
+        "answer": "For an individual, yes. The 13-digit CNIC serves as the NTN or registration number. You still need to complete income tax registration."
       },
       {
-        "question": "How long does FBR POS setup take?",
-        "answer": "A typical setup — IRIS registration, API integration, and staff training — completes within 24 hours."
+        "question": "Does an Iris account give me an STRN?",
+        "answer": "No. Sales tax registration is a separate application, followed by biometric verification at a NADRA e-Sahulat Centre within 30 days."
       },
       {
-        "question": "What are the FBR penalties for non-compliance?",
-        "answer": "Fines start at PKR 10,000 for a first offense and can reach PKR 1,000,000 for repeated violations, plus STRN suspension and forced closure."
+        "question": "Does registering on Iris connect my POS to FBR?",
+        "answer": "No. Your outlets and billing points must be registered, and your POS software must be integrated so invoices reach FBR's system."
       },
       {
-        "question": "Is the integration officially FBR approved?",
-        "answer": "Compliant systems integrate directly with the FBR IRIS API using official endpoints. Every invoice carries a valid FBR QR code confirming submission."
+        "question": "What should I do if I forget my Iris password?",
+        "answer": "Use Forgot Password on the login screen. If you have also lost your registered phone or email, visit your nearest tax office."
+      },
+      {
+        "question": "Where can I get help from FBR?",
+        "answer": "FBR's Iris help material gives helpline@fbr.gov.pk for questions. You can also visit a facilitation counter at an FBR Tax House."
       }
     ],
     "publishedAt": "2026-08-13T02:25:11.373Z",
-    "readTime": 7,
-    "version": 2,
+    "readTime": 8,
+    "version": 3,
     "authorName": "Phelix ERP Team",
     "heroImage": {
       "url": "https://images.pexels.com/photos/36870381/pexels-photo-36870381.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
@@ -579,7 +587,8 @@
       "photographerUrl": "https://www.pexels.com/@open-borders",
       "pexelsUrl": "https://www.pexels.com/photo/traditional-butcher-shop-scene-in-pakistan-36870381/"
     },
-    "lastUpdated": "2026-08-13T02:25:19.184Z"
+    "lastUpdated": "2027-01-02T15:11:02.498Z",
+    "reviewedAt": "2027-01-02T15:11:02.498Z"
   },
   {
     "slug": "fbr-iris-portal-registration-for-unregistered-person",
@@ -763,38 +772,46 @@
   },
   {
     "slug": "fbr-e-integration-deadlines",
-    "title": "Top 5 FBR E-Integration Deadlines to Track",
-    "metaDescription": "Discover the latest FBR e-integration deadlines and ensure compliance to avoid penalties. Learn how to integrate with FBR IRIS and meet the Sales Tax Act r",
+    "title": "FBR E-Integration Deadlines: What to Do Now the Dates Have Passed",
+    "metaDescription": "FBR's e-invoicing dates have passed, so check your group's deadline, the penalties for missing it and the steps to get your business connected.",
     "keywords": [
-      "fbr e integration deadlines",
-      "fbr e integration deadlines pakistan",
-      "fbr pos compliance pakistan"
+      "FBR e-integration deadlines",
+      "FBR e-invoicing deadline",
+      "SRO 1852 deadline dates",
+      "FBR integration penalty",
+      "FBR POS integration",
+      "Tier-1 retailer integration",
+      "FBR licensed integrator"
     ],
     "faqs": [
       {
-        "question": "Do I need special hardware for fbr e integration deadlines?",
-        "answer": "No. A compliant POS runs on any Android phone, iPhone, tablet, or laptop. No specialised POS terminals required."
+        "question": "What was the last FBR e-invoicing deadline?",
+        "answer": "Under SRO 1852(I)/2025, the last group, \"all other registered persons\", had to start issuing e-invoices by 31 December 2025."
       },
       {
-        "question": "What happens if my internet goes down during billing?",
-        "answer": "Transactions are stored locally during outages and automatically sync to FBR IRIS with correct timestamps when connectivity returns."
+        "question": "Is there a new extension for 2027?",
+        "answer": "We found no new general extension as of 2 January 2027. Check FBR's latest SROs and General Orders for anything specific to your sector."
       },
       {
-        "question": "How long does FBR POS setup take?",
-        "answer": "A typical setup — IRIS registration, API integration, and staff training — completes within 24 hours."
+        "question": "What is the penalty for not integrating?",
+        "answer": "FBR's Circular 01 of 2026 states Rs 1 million, then up to Rs 5 million if the failure continues one month after the first penalty. Premises can be sealed and registration can be suspended."
       },
       {
-        "question": "What are the FBR penalties for non-compliance?",
-        "answer": "Fines start at PKR 10,000 for a first offense and can reach PKR 1,000,000 for repeated violations, plus STRN suspension and forced closure."
+        "question": "Can I still integrate after missing my date?",
+        "answer": "Yes, you should start the process through a licensed integrator. Connecting late may not remove penalties or action already taken, so speak to a tax adviser about notices."
       },
       {
-        "question": "Is the integration officially FBR approved?",
-        "answer": "Compliant systems integrate directly with the FBR IRIS API using official endpoints. Every invoice carries a valid FBR QR code confirming submission."
+        "question": "Do I have to pay for integration?",
+        "answer": "The rules say PRAL provides integration services free on demand. Other integrators may charge, and your billing software or equipment may have separate costs."
+      },
+      {
+        "question": "What if my internet stops while billing?",
+        "answer": "Mark those bills as offline and upload them within 24 hours after service is restored. Check that your software does this, and confirm the uploads went through."
       }
     ],
     "publishedAt": "2026-07-28T02:47:10.746Z",
-    "readTime": 7,
-    "version": 3,
+    "readTime": 8,
+    "version": 4,
     "authorName": "Phelix ERP Team",
     "heroImage": {
       "url": "https://images.pexels.com/photos/36870381/pexels-photo-36870381.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
@@ -804,7 +821,8 @@
       "photographerUrl": "https://www.pexels.com/@open-borders",
       "pexelsUrl": "https://www.pexels.com/photo/traditional-butcher-shop-scene-in-pakistan-36870381/"
     },
-    "lastUpdated": "2026-07-29T02:45:38.313Z"
+    "lastUpdated": "2027-01-02T15:06:58.479Z",
+    "reviewedAt": "2027-01-02T15:06:58.479Z"
   },
   {
     "slug": "fbr-ntn-registration-requirements",
@@ -1027,38 +1045,46 @@
   },
   {
     "slug": "fbr-non-compliance-penalties-2025",
-    "title": "Avoid FBR Non Compliance Penalties 2025: A Guide",
-    "metaDescription": "Learn about FBR non compliance penalties 2025 and how to avoid them with Phelix ERP. Discover the consequences of non-compliance and the benefits of integr",
+    "title": "FBR Non-Compliance Penalties: What Shop Owners Risk in 2027",
+    "metaDescription": "See FBR non-compliance penalties for Pakistani shops, including integration fines, late return charges, sealing risks and what to do after a notice.",
     "keywords": [
-      "fbr non compliance penalties 2025",
-      "fbr non compliance penalties 2025 pakistan",
-      "fbr pos compliance pakistan"
+      "FBR non-compliance penalties",
+      "FBR penalty Pakistan",
+      "FBR POS integration penalty",
+      "late sales tax return penalty",
+      "Tier-1 retailer penalty",
+      "FBR shop sealing",
+      "FBR penalty notice"
     ],
     "faqs": [
       {
-        "question": "What are FBR Non Compliance Penalties 2025?",
-        "answer": "FBR non compliance penalties 2025 refer to the penalties imposed by the FBR on businesses that fail to comply with the Sales Tax Act and Federal Excise Act."
+        "question": "What is the penalty for not integrating with FBR?",
+        "answer": "If you are required to integrate and miss the time allowed, the penalty can be up to Rs 1 million. If the failure continues one month after that penalty, a further penalty of up to Rs 5 million can apply. Your premises can also be sealed."
       },
       {
-        "question": "How can I avoid FBR Non Compliance Penalties 2025?",
-        "answer": "You can avoid FBR non compliance penalties 2025 by registering for FBR IRIS, integrating your POS system with FBR IRIS, generating QR invoices, verifying invoices, and maintaining records."
+        "question": "What is the penalty for a late sales tax return?",
+        "answer": "It is Rs 50,000. If you file within 10 days of the due date, it is Rs 2,000 for each day late. A default surcharge can also apply to tax paid late."
       },
       {
-        "question": "What is the penalty for failure to register for FBR IRIS?",
-        "answer": "The penalty for failure to register for FBR IRIS is PKR 50,000."
+        "question": "Can FBR seal my shop?",
+        "answer": "Yes, in certain cases. These include failure to integrate when required. Tier-1 retailers can also face sealing action over invoices with a missing FBR number or QR code, or a fake one."
       },
       {
-        "question": "What is the penalty for failure to integrate POS system with FBR IRIS?",
-        "answer": "The penalty for failure to integrate POS system with FBR IRIS is PKR 100,000."
+        "question": "Is every shop a Tier-1 retailer?",
+        "answer": "No. Turnover above Rs 200 million is one test, and the law has others. A smaller shop may still have registration, invoicing or integration duties, so check your own case."
       },
       {
-        "question": "What is the penalty for failure to generate QR invoices?",
-        "answer": "The penalty for failure to generate QR invoices is PKR 200,000."
+        "question": "How long do I have to appeal a sales tax order?",
+        "answer": "Generally 30 days from the day you receive the order. This is different from the reply date on a show cause notice, so track both."
+      },
+      {
+        "question": "Are sales tax and income tax penalties the same?",
+        "answer": "No. They come from different laws and have different returns. You can be up to date on one and still face a penalty on the other."
       }
     ],
     "publishedAt": "2026-07-13T02:13:52.693Z",
-    "readTime": 4,
-    "version": 2,
+    "readTime": 9,
+    "version": 3,
     "authorName": "Phelix ERP Team",
     "heroImage": {
       "url": "https://images.pexels.com/photos/36870381/pexels-photo-36870381.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
@@ -1068,7 +1094,8 @@
       "photographerUrl": "https://www.pexels.com/@open-borders",
       "pexelsUrl": "https://www.pexels.com/photo/traditional-butcher-shop-scene-in-pakistan-36870381/"
     },
-    "lastUpdated": "2026-07-13T02:14:14.567Z"
+    "lastUpdated": "2027-01-02T15:04:45.487Z",
+    "reviewedAt": "2027-01-02T15:04:45.487Z"
   },
   {
     "slug": "fbr-invoice-number",
@@ -2075,40 +2102,54 @@
   },
   {
     "slug": "best-pos-software-pakistan-fbr-compliant-2026",
-    "title": "Best FBR-Compliant POS Software in Pakistan 2026",
-    "metaDescription": "How to choose the best FBR-compliant POS software in Pakistan 2026 — key features, red flags, pricing, and what real compliance actually looks like.",
+    "title": "Best POS Software in Pakistan: How to Choose an FBR-Compliant One",
+    "metaDescription": "Compare POS software for your Pakistani shop: the FBR rules it must meet, what to test in a demo, free download risks and the steps to go live.",
     "keywords": [
       "best POS software Pakistan",
-      "FBR POS software Pakistan",
-      "FBR compliant POS system",
-      "POS system Pakistan 2026"
+      "FBR compliant POS software",
+      "FBR POS system for retail",
+      "FBR POS software download",
+      "free POS software Pakistan",
+      "Tier-1 retailer POS integration",
+      "FBR licensed integrator"
     ],
     "publishedAt": "2026-04-24T09:00:00.000Z",
-    "readTime": 8,
+    "readTime": 9,
     "faqs": [
       {
-        "question": "How do I know if a POS system is genuinely FBR compliant?",
-        "answer": "A genuinely FBR-compliant system connects to FBR IRIS in real time via the official API, generates QR codes on every invoice, and can show you live transaction records in your IRIS portal within seconds of a sale. Ask the vendor to demonstrate an invoice appearing in your IRIS portal before you purchase."
+        "question": "Which is the best POS software in Pakistan?",
+        "answer": "It depends on your shop. Choose one that meets your FBR duties through a licensed integrator, handles your daily sales easily and has written support terms. Test it before paying."
       },
       {
-        "question": "What is the difference between FBR-integrated and FBR-ready POS software?",
-        "answer": "FBR-integrated means the software is already connected to IRIS and works out of the box. FBR-ready usually means the software can theoretically support integration but requires additional development work. Always insist on integrated, not just ready."
+        "question": "Can I use free POS software for FBR billing?",
+        "answer": "Only if it is properly integrated and meets the invoicing rules. A free download alone does not connect you. Never use a cracked copy."
       },
       {
-        "question": "Can I use an international POS like Square or Toast in Pakistan for FBR compliance?",
-        "answer": "No. International POS platforms do not support FBR IRIS API integration. They are designed for other countries' tax systems. You must use a POS system built specifically for Pakistan's FBR IRIS requirements."
+        "question": "Are the FBR POS rules different in each city?",
+        "answer": "Federal sales tax rules on goods are the same across these cities. Service businesses should also check the tax authority that covers their services."
       },
       {
-        "question": "What should FBR POS software cost in Pakistan?",
-        "answer": "Genuine FBR-compliant POS software for a single branch typically costs PKR 1,500–3,500 per month. Be cautious of very cheap one-time-payment solutions — FBR requirements change regularly and software that does not receive updates will quickly become non-compliant."
+        "question": "Is FBR integration free?",
+        "answer": "PRAL integration services are free on demand. Your software, equipment or another integrator may still cost money."
       },
       {
-        "question": "Does FBR POS software need to handle multiple tax rates?",
-        "answer": "Yes. Pakistani businesses sell products across different tax categories — standard 18% GST, reduced rates for certain food and pharmaceutical items, and zero-rated or exempt categories. Your POS software must correctly apply the right rate to each product line."
+        "question": "What if the internet stops while I am billing?",
+        "answer": "Bills made during the failure must be marked as offline and uploaded within 24 hours after service is restored. Check afterwards that every bill went through."
+      },
+      {
+        "question": "How can I check that a sale reached FBR?",
+        "answer": "Use the Tax Asaan app to scan the receipt's QR code or enter its FBR invoice number. If it does not verify, contact your provider or integrator at once."
+      },
+      {
+        "question": "What is the penalty for not integrating?",
+        "answer": "For those required to integrate, it is Rs 1 million, then up to Rs 5 million if the failure continues one month after the first penalty. Sealing and registration suspension are also possible."
       }
     ],
     "pinnedTitle": true,
-    "cluster": "pos-software"
+    "cluster": "pos-software",
+    "lastUpdated": "2027-01-02T15:09:01.669Z",
+    "reviewedAt": "2027-01-02T15:09:01.669Z",
+    "version": 2
   },
   {
     "slug": "how-to-register-pos-fbr-pakistan-step-by-step",
