@@ -613,7 +613,7 @@ export default function FBRCheckerPage() {
                 label: "FBR e-Invoicing Pakistan Explained — What Every Business Must Know",
               },
               {
-                href: "/blog/retail-pos-compliance-pakistan-fbr-penalties-guide",
+                href: "/blog/fbr-non-compliance-penalties-2025",
                 label: "FBR POS Compliance for Retailers — Avoid Penalties in 2026",
               },
             ].map(({ href, label }) => (

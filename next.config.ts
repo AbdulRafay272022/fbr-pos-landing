@@ -1,4 +1,14 @@
 import type { NextConfig } from "next";
+import merged from "./data/merged.json";
+
+// Posts merged into a stronger page: { page that stays: [old slugs] }
+const mergedRedirects = Object.entries(merged).flatMap(([page, slugs]) =>
+  slugs.map((slug) => ({
+    source:      `/blog/${slug}`,
+    destination: page.startsWith("/") ? page : `/blog/${page}`,
+    permanent:   true,
+  })),
+);
 
 const nextConfig: NextConfig = {
   /**
@@ -16,6 +26,7 @@ const nextConfig: NextConfig = {
    */
   async redirects() {
     return [
+      ...mergedRedirects,
       { source: "/pricing", destination: "/#pricing", permanent: true },
       {
         source:      "/services/restaurant-billing-software-pakistan",
