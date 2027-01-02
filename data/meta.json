@@ -1,9 +1,9 @@
 {
   "lastTopicIndex": -1,
   "agent": {
-    "isRunning": true,
-    "lockedAt": "2027-01-02T02:25:40.811Z",
-    "lockedBy": "run-mydsuvyq"
+    "isRunning": false,
+    "lockedAt": null,
+    "lockedBy": null
   },
   "stats": {
     "lastScrapeAt": "2026-08-20T02:50:51.856Z",
@@ -11,6 +11,27 @@
     "lastUpdateAt": "2026-08-26T02:20:54.257Z",
     "blogsGeneratedTotal": 49,
     "blogsUpdatedTotal": 0,
-    "keywordsUsedTotal": 0
+    "keywordsUsedTotal": 0,
+    "lastSeoFetchAt": "2027-01-02T02:25:46.749Z",
+    "totalImpressions": 8,
+    "avgCTR": 0,
+    "topPages": [
+      {
+        "slug": "retail-inventory-management-pakistan-track-stock-with-fbr-pos-system",
+        "impressions": 7,
+        "ctr": 0,
+        "position": 2.571428571428571
+      },
+      {
+        "slug": "multi-branch-pos-system-pakistan-managing-multiple-stores-with-fbr",
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      }
+    ],
+    "lastConversionOptAt": "2027-01-02T02:25:47.138Z",
+    "conversionsOptimizedTotal": 0,
+    "lastDecayDetectAt": "2027-01-02T02:25:49.418Z",
+    "decaysDetectedTotal": 0
   }
 }
