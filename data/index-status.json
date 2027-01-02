@@ -1,0 +1,738 @@
+{
+  "checkedAt": "2027-01-02T00:03:19.365Z",
+  "total": 99,
+  "indexed": 6,
+  "byReason": {
+    "Submitted and indexed": 6,
+    "URL is unknown to Google": 92,
+    "Crawled - currently not indexed": 1
+  },
+  "pages": [
+    {
+      "url": "https://phelixerp.online",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2026-12-30T12:37:54Z",
+      "googleCanonical": "https://phelixerp.online"
+    },
+    {
+      "url": "https://phelixerp.online/blog",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2026-11-29T09:38:26Z",
+      "googleCanonical": "https://phelixerp.online/blog"
+    },
+    {
+      "url": "https://phelixerp.online/fbr-checker",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2026-11-20T07:11:13Z",
+      "googleCanonical": "https://phelixerp.online/fbr-checker"
+    },
+    {
+      "url": "https://phelixerp.online/contact",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/about",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/case-studies",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/case-studies/lahore-pharmacy-fbr-compliance",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/case-studies/islamabad-restaurant-pos",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/authors/phelix-erp-team",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/services/pos-system-for-pharmacy-pakistan",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/services/pos-system-for-restaurant-pakistan",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/further-tax-unregistered-buyers-pos-invoice-pakistan",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-credit-debit-note-sales-return-72-hour-rule",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/best-fbr-pos-system-for-restaurant-in-multan",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-suspend-iris-pos-other-tax-services-maintenance",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-pos-sync-failed-how-to-fix-pakistan",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/best-fbr-pos-system-for-restaurant-in-faisalabad",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-penalty-increase-july-1",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/what-is-fbr-and-its-functions",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/best-fbr-pos-system-for-restaurant-in-rawalpindi",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/pakistan-orders-wider-pos-rollout-after-billion-tax",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/retailers-denounce-harassment-pos-glitches",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-integrates-big-retailers-into-pos-system",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-proposes-voluntary-tax-regime-small-traders",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/what-is-fbr-iris-account",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-iris-portal-irisfbrgovpk",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-iris-portal-registration-for-unregistered-person",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/best-fbr-pos-system-for-restaurant-in-islamabad",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/sales-tax-exempt-items-in-pakistan-2025",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/sales-tax-on-services-in-pakistan-2025-26",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/sales-tax-pakistan-2025",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-extends-e-invoice-integration-deadline",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-electronic-invoice-integration-deadlines",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-sales-tax-integration-deadline-extension",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/best-fbr-pos-system-for-restaurant-in-karachi",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-electronic-invoicing-integration-deadline-extension",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-e-integration-deadlines",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-integration-deadline",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/restaurant-pos-software-pakistan",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/best-fbr-pos-system-for-retail-in-quetta",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/pos-software-pakistan-free-download-with-crack",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-ntn-registration-requirements",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-iris-api-integration-guide-pakistan-2026",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/best-fbr-pos-system-for-retail-in-peshawar",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-rules-and-regulations",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-compliance-level",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-pos-integration-cost-pakistan",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-non-compliance-penalties-2025",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2026-10-25T19:23:37Z",
+      "googleCanonical": "https://phelixerp.online/blog/fbr-non-compliance-penalties-2025"
+    },
+    {
+      "url": "https://phelixerp.online/blog/best-fbr-pos-system-for-retail-in-multan",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-invoice-number",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/digital-invoicing-fbr-pakistan",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/how-to-verify-fbr-invoice-pakistan",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/best-fbr-pos-system-for-retail-in-faisalabad",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-audit-penalty-increases",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-strn-registration-guide-pakistan",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-penalty-us-182",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/what-is-fbr-tier-1-retailer-pakistan",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-pos-system-integration",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/best-fbr-pos-system-for-retail-in-rawalpindi",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/services-for-fbr-penalty-pakistan",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-compliance-checklist-for-pakistani-businesses-2026-complete-guide",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-penalty-declared-value-reversal",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-pos-system-retailers",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-retail-sector-pos-system-issues",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/how-to-configure-fbr-penalty-in-pakistan",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/multi-branch-pos-system-pakistan-fbr-compliance-complete-guide-2026",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-pos-integration-system-failures",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-pos-invoicing-system",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-pos-software-download",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/traders-difficulties-fbr-pos-system",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/best-fbr-pos-system-for-restaurant-in-lahore",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-pos-system-lahore-retailers-2026",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-compliance-checklist-pakistan-businesses-2026",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-pos-compliance-wholesale-distributors-pakistan",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-pos-integration-monthly-sales-tax-returns-pakistan",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/cloud-fbr-pos-system-benefits-pakistan",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-pos-system-karachi-businesses",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/retail-inventory-management-fbr-pos-pakistan",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-pos-system-pharmacies-pakistan-2026",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-pos-system-restaurants-pakistan-2026",
+      "verdict": "NEUTRAL",
+      "coverage": "Crawled - currently not indexed",
+      "lastCrawl": "2026-09-19T00:03:56Z",
+      "googleCanonical": "https://phelixerp.online/blog/fbr-pos-system-restaurants-pakistan-2026"
+    },
+    {
+      "url": "https://phelixerp.online/blog/generate-fbr-qr-invoices-pakistan",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-pos-system-issues",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-penalty-rollback-customs",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/best-fbr-pos-system-for-retail-in-islamabad",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-penalty-for-late-filing",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/best-fbr-pos-system-for-retail-in-lahore",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-penalty-rto-lahore-official",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/multi-branch-pos-system-pakistan-managing-multiple-stores-with-fbr",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2026-11-24T09:38:36Z",
+      "googleCanonical": "https://phelixerp.online/blog/multi-branch-pos-system-pakistan-managing-multiple-stores-with-fbr"
+    },
+    {
+      "url": "https://phelixerp.online/blog/retail-inventory-management-pakistan-track-stock-with-fbr-pos-system",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2026-11-29T12:59:34Z",
+      "googleCanonical": "https://phelixerp.online/blog/retail-inventory-management-pakistan-track-stock-with-fbr-pos-system"
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-sales-tax-returns-pakistan-how-pos-integration-simplifies-monthly-filing",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/pos-system-lahore-fbr-integration-for-lahore-retailers-2026",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/pos-system-karachi-fbr-compliant-solutions-for-karachi-businesses",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-pos-system-for-restaurants-in-pakistan-what-you-must-know-in-2026",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/how-to-generate-fbr-qr-invoices-in-pakistan-step-by-step-guide",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-pos-system-for-pharmacies-in-pakistan-complete-compliance-guide-2026",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/retail-pos-compliance-pakistan-fbr-penalties-guide",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/fbr-e-invoicing-pakistan-explained",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/best-pos-software-pakistan-fbr-compliant-2026",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://phelixerp.online/blog/how-to-register-pos-fbr-pakistan-step-by-step",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "googleCanonical": null
+    }
+  ],
+  "errors": [
+    "https://phelixerp.online/case-studies/karachi-retail-multi-branch: Error: Google 500: {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"status\": \"INTERNAL\"\n  }\n}\n",
+    "https://phelixerp.online/services/pos-system-for-wholesale-distributors-pakistan: Error: Google 500: {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"status\": \"INTERNAL\"\n  }\n}\n",
+    "https://phelixerp.online/blog/fbr-strn-suspended-how-to-restore-sales-tax-registration: Error: Google 500: {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"status\": \"INTERNAL\"\n  }\n}\n",
+    "https://phelixerp.online/blog/third-schedule-items-pos-billing-retail-price-sales-tax: Error: Google 500: {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"status\": \"INTERNAL\"\n  }\n}\n",
+    "https://phelixerp.online/blog/fbr-income-tax-return-deadline: Error: Google 500: {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"status\": \"INTERNAL\"\n  }\n}\n",
+    "https://phelixerp.online/blog/fbr-tax-penalty: Error: Google 500: {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"status\": \"INTERNAL\"\n  }\n}\n",
+    "https://phelixerp.online/blog/fbr-tier-1-retailers: Error: Google 500: {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"status\": \"INTERNAL\"\n  }\n}\n",
+    "https://phelixerp.online/blog/gerrys-dnata-fbr-penalty: Error: Google 500: {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"status\": \"INTERNAL\"\n  }\n}\n",
+    "https://phelixerp.online/blog/best-fbr-pos-system-for-retail-in-karachi: Error: Google 500: {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"status\": \"INTERNAL\"\n  }\n}\n",
+    "https://phelixerp.online/blog/how-to-setup-fbr-penalty-in-pakistan: Error: Google 500: {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"status\": \"INTERNAL\"\n  }\n}\n",
+    "https://phelixerp.online/blog/fbr-iris-portal-pakistan-pos-registration-guide: Error: Google 500: {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"status\": \"INTERNAL\"\n  }\n}\n",
+    "https://phelixerp.online/blog/multi-branch-pos-system-pakistan-fbr-compliance: Error: Google 500: {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"status\": \"INTERNAL\"\n  }\n}\n",
+    "https://phelixerp.online/blog/fbr-penalty-notice: Error: Google 500: {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"status\": \"INTERNAL\"\n  }\n}\n",
+    "https://phelixerp.online/blog/fbr-pos-system-pakistan-complete-guide-2026: Error: Google 500: {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"status\": \"INTERNAL\"\n  }\n}\n"
+  ],
+  "aiSearch": {
+    "days": 28,
+    "clicks": 0,
+    "impressions": 14,
+    "pages": [
+      {
+        "url": "https://phelixerp.online/",
+        "clicks": 0,
+        "impressions": 12
+      },
+      {
+        "url": "https://phelixerp.online/blog/retail-inventory-management-pakistan-track-stock-with-fbr-pos-system",
+        "clicks": 0,
+        "impressions": 2
+      }
+    ]
+  }
+}
